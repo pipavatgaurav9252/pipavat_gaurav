@@ -10,17 +10,16 @@ header {
   
 }
 
-.logo a{
-    color: #9333ea;
-}
+
 .logo {
     display: flex;
     align-items: center;
     gap: 8px;
-    color: #ffffff;
+    color:#9333ea;
     font-size: 25px;
     font-weight: bold;
     cursor: pointer;
+
 }
 
 .logo i {
@@ -53,7 +52,7 @@ nav a {
 
 .logo a {
     text-decoration: none;
-    color: #9333ea;
+    
 }
 
 
