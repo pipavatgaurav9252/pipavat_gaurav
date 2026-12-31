@@ -1,0 +1,150 @@
+#education {
+    padding: 80px 5%;
+    background-color: #0d0b18;
+}
+
+.hadding {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.hadding h2 {
+    font-size: 38px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.hadding p {
+    color: #aaa4b8;
+    font-size: 16px;
+}
+
+
+
+.education-card {
+    display: inline-block;
+    width: 48%;
+    padding: 10px;
+    vertical-align: top;
+}
+
+.e-card {
+    background: linear-gradient(145deg, #1b1630, #24183b);
+    border: 1px solid rgba(180, 70, 255, 0.3);
+    border-radius: 15px;
+    padding: 30px;
+    min-height: 190px;
+    transition: 0.3s ease;
+}
+
+.e-card:hover {
+    transform: translateY(-8px);
+    border-color: #b446ff;
+    box-shadow: 0 10px 30px rgba(180, 70, 255, 0.15);
+}
+
+.e-card h3 {
+    font-size: 22px;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.e-card p {
+    color: #b8b2c7;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+
+
+.edu-btn {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.edu-btn button {
+    background-color: rgba(180, 70, 255, 0.15);
+    color: #c77aff;
+    border: 1px solid #8f36c9;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+
+@media screen and (max-width: 768px) {
+
+    #education {
+        padding: 60px 5%;
+    }
+
+    .hadding h2 {
+        font-size: 32px;
+    }
+
+    .education-card {
+        width: 100%;
+        display: block;
+        padding: 10px 0;
+    }
+
+    .e-card {
+        padding: 25px;
+        min-height: auto;
+    }
+
+    .e-card h3 {
+        font-size: 21px;
+    }
+
+}
+
+@media screen and (max-width: 425px) {
+
+    #education {
+        padding: 45px 5%;
+    }
+
+    .hadding {
+        margin-bottom: 25px;
+    }
+
+    .hadding h2 {
+        font-size: 28px;
+    }
+
+    .hadding p {
+        font-size: 13px;
+    }
+
+    .education-card {
+        width: 100%;
+        padding: 8px 0;
+    }
+
+    .e-card {
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    .e-card h3 {
+        font-size: 18px;
+    }
+
+    .e-card p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .edu-btn {
+        gap: 7px;
+    }
+
+    .edu-btn button {
+        padding: 7px 12px;
+        font-size: 12px;
+    }
+
+}
