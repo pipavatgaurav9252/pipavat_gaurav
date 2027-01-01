@@ -1,118 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+
 .project-section {
     width: 100%;
-    height: auto;
+    max-width: 1300px;
     margin: auto;
     padding: 45px 25px;
     box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
 }
+ 
 
 
 .project-heading {
     text-align: center;
-    margin-bottom: 30px;
+    margin-bottom: 35px;
 }
 
 .project-heading h2 {
     font-size: 35px;
-    margin-bottom: 8px;
     color: white;
+    margin: 0 0 8px;
 }
 
 .project-heading span {
-    color: #b446ff;
+    color: #c084fc;
 }
 
 .project-heading p {
-    color: #c9bfe8;
+    color: #b8aed0;
     font-size: 14px;
+    margin: 0;
 }
 
 
 .project-list {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
 }
 
 
-
-.project-card,
-.project-card.reverse {
+.project-card {
     display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 15px;
-    padding: 13px;
-    background: #180c40;
-    border: 1px solid #3d2386;
-    border-radius: 14px;
-    box-sizing: border-box;
-    min-width: 0;
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px;
+    background: #1c1530;
+    border: 1px solid #30254d;
+    border-radius: 16px;
     transition: 0.3s;
 }
 
 .project-card:hover {
-    transform: translateY(-4px);
-    border-color: #b446ff;
-    box-shadow: 0 5px 20px rgba(124, 31, 255, 0.2);
+    transform: translateY(-5px);
+    border-color: #a855f7;
 }
 
-
-
+/* Image */
 .project-image {
-    width: 42%;
-    flex-shrink: 0;
     overflow: hidden;
-    border-radius: 9px;
+    border-radius: 10px;
 }
 
 .project-image img {
     display: block;
     width: 100%;
-    height: 115px;
+    height: 130px;
     object-fit: cover;
-    border-radius: 9px;
+    object-position: top;
 }
 
-
-
+/* Content box */
 .project-content {
-    width: 58%;
-    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 14px;
+    background: #261d3d;
+    border-left: 3px solid #a855f7;
+    border-radius: 10px;
 }
 
 .project-content h3 {
-    font-size: 18px;
-    color: white;
-    margin-bottom: 6px;
+    font-size: 16px;
+    color: #c084fc;
+    margin: 0 0 6px;
 }
 
 .project-content p {
-    color: #c9bfe8;
+    color: #b8aed0;
     font-size: 12px;
-    line-height: 1.5;
-    margin-bottom: 10px;
+    line-height: 1.6;
+    margin: 0 0 12px;
 }
 
-
-
+/* Tags */
 .project-tags {
     display: flex;
-    align-items: center;
     flex-wrap: wrap;
-    gap: 5px;
+    align-items: center;
+    gap: 4px;
+    margin-top: auto;
 }
 
 .project-tags button {
-    padding: 5px 8px;
+    padding: 4px 7px;
     border: none;
-    border-radius: 15px;
+    border-radius: 12px;
     color: white;
-    font-size: 10px;
+    font-family: inherit;
+    font-size: 9px;
 }
 
 .project-tags .html-tag {
-    background: #5420c9;
+    background: #b5472b;
 }
 
 .project-tags .css-tag {
@@ -120,21 +122,23 @@
 }
 
 .project-tags .js-tag {
-    background: #a9462f;
+    background: #7c5a0b;
 }
 
 .project-tags a {
-    color: white;
-    font-size: 19px;
     margin-left: auto;
+    color: white;
+    font-size: 18px;
     text-decoration: none;
+    transition: 0.3s;
+}
+
+.project-tags a:hover {
+    color: #c084fc;
 }
 
 
-
-
-@media screen and (max-width: 768px) {
-
+@media (max-width: 768px) {
     .project-section {
         padding: 40px 20px;
     }
@@ -144,34 +148,17 @@
         gap: 15px;
     }
 
-    .project-card,
-    .project-card.reverse {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 12px;
-        padding: 12px;
-    }
-
-    .project-image,
-    .project-content {
-        width: 100%;
-    }
-
     .project-image img {
-        height: 125px;
+        height: 150px;
     }
 
     .project-content h3 {
         font-size: 17px;
     }
-
 }
 
 
-
-
-@media screen and (max-width: 425px) {
-
+@media (max-width: 425px) {
     .project-section {
         padding: 35px 15px;
     }
@@ -189,22 +176,19 @@
         gap: 18px;
     }
 
-    .project-card,
-    .project-card.reverse {
-        flex-direction: column;
-        padding: 13px;
-    }
-
     .project-image img {
         height: 170px;
     }
 
     .project-content h3 {
-        font-size: 19px;
+        font-size: 20px;
     }
 
     .project-content p {
         font-size: 13px;
     }
 
+    .project-tags button {
+        font-size: 11px;
+    }
 }

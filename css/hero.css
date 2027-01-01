@@ -15,9 +15,9 @@
 }
 
 .hero-containt p:first-child {
-    color: #a78bfa;
+    color: #7e0b0b;
     font-size: 18px;
-    margin-bottom: 15px;
+
 }
 
 .hero-containt h2 {
@@ -31,9 +31,9 @@
 }
 
 .hero-containt p {
-    font-size: 17px;
+    font-size: 20px;
     line-height: 1.7;
-    color: #c4b5fd;
+    color: #a855f7;
     margin-bottom: 15px;
 }
 
